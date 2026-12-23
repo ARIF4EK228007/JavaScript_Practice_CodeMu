@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="ru">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>JavaScript — практикум</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><div class="brand"><span class="logo">JS</span><div><strong>Практика JavaScript</strong><small>Простые задания</small></div></div><div class="overall"><span id="progress"></span><div class="track"><div id="progressBar"></div></div></div></header>
+<div class="layout"><aside>
+<div class="filter"><label for="search">Поиск</label><input id="search" placeholder="Например: массивы"></div>
+<nav id="lessons"></nav></aside>
+<main><div class="crumb" id="crumb">Каталог</div><h1 id="title">Выберите урок</h1><div id="meta"></div><div class="tasklist" id="tasks"></div>
+<section id="workspace" hidden><div class="workspace-head"><h2 id="taskTitle">Задание</h2><span id="status"></span></div>
+<div id="notice"></div><details id="htmlPanel" hidden><summary>HTML для задания</summary><textarea id="htmlEditor" spellcheck="false" aria-label="HTML задания"></textarea></details><div class="editor-header"><label for="editor">Код JavaScript</label><button id="copy" class="secondary">Копировать</button></div><textarea id="editor" spellcheck="false" aria-label="Код решения"></textarea>
+<div class="buttons"><button id="run">▶ Запустить</button><button id="reset" class="secondary">Вернуть пример</button><label class="prompt"><input type="checkbox" id="dialogs"> Разрешить окна ввода</label></div>
+<div class="result-grid"><section class="panel"><div class="panel-title">Результат / DOM</div><iframe id="preview" title="Результат выполнения" sandbox="allow-scripts allow-modals"></iframe></section><section class="panel"><div class="panel-title">Консоль <button id="clear" class="small secondary">Очистить</button></div><pre id="output" aria-live="polite"></pre></section></div></section>
+<div class="empty" id="empty">Выберите тему в меню слева, а затем номер задания. Оригинальные условия доступны по ссылкам на учебник.</div>
+</main></div><script src="data.js"></script><script src="app.js"></script>
+</body></html>
